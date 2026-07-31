@@ -454,14 +454,4 @@ Default LLM via <a href="https://nebius.com/">Nebius</a>
 
 <br><br>
 
-<sub>
-<a href="https://github.com/FareedKhan-dev/all-agentic-architectures/stargazers">★ Star</a>
-&nbsp;·&nbsp;
-<a href="https://github.com/FareedKhan-dev/all-agentic-architectures/fork">Fork</a>
-&nbsp;·&nbsp;
-<a href="https://github.com/FareedKhan-dev/all-agentic-architectures/issues/new/choose">Open an issue</a>
-&nbsp;·&nbsp;
-<a href="https://github.com/FareedKhan-dev/all-agentic-architectures/discussions">Discuss</a>
-</sub>
-
 </div>
