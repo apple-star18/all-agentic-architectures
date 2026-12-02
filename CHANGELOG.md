@@ -4,6 +4,50 @@ All notable changes to this project will be documented in this file. From `0.2.0
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.0](https://github.com/apple-star18/all-agentic-architectures/compare/v0.3.0...v0.4.0) (2026-12-02)
+
+
+### Features
+
+* 17 foundational architecture patterns ([0a04a49](https://github.com/apple-star18/all-agentic-architectures/commit/0a04a49a030d5d3c309237ff061f6ae4d7d3d1df))
+* 18 advanced architecture patterns ([8ee57a5](https://github.com/apple-star18/all-agentic-architectures/commit/8ee57a525323f1c91e41018efbf89eae6470e766))
+* **benchmarks:** 17-task suite + run_benchmark.py + leaderboard ([9676ae0](https://github.com/apple-star18/all-agentic-architectures/commit/9676ae0addd77f1ad5aca3bc5573c3d5bdd0e9d6))
+* **core:** Architecture ABC + factories + memory/tools/ui scaffolding ([3edae7e](https://github.com/apple-star18/all-agentic-architectures/commit/3edae7ebea59203533de9efe9c83eb5007124aab))
+* **data:** Stardust sample corpus for the RAG-family notebooks ([1ac8983](https://github.com/apple-star18/all-agentic-architectures/commit/1ac898304b707ac5570e00d77fb3e16853ea4f5a))
+* **scripts:** execute_notebooks.py driver ([d794fb7](https://github.com/apple-star18/all-agentic-architectures/commit/d794fb7e7b41419fd92ebc055308714562b4be5c))
+* **scripts:** notebook_builder helper for the canonical 11-section template ([1b14622](https://github.com/apple-star18/all-agentic-architectures/commit/1b14622796692ab91e7db3343385c0431b83634e))
+
+
+### Bug Fixes
+
+* **ci:** relax over-strict ruff config and fix the few real lint hits ([afe0083](https://github.com/apple-star18/all-agentic-architectures/commit/afe0083d072aa8f46cbe6efc5dbaa334d9c23e26))
+* **ci:** ruff-format whole tree, remove missing mkdocs custom_dir, give pytest dummy keys ([6ec5a80](https://github.com/apple-star18/all-agentic-architectures/commit/6ec5a80872857baf4f049079f4c947f7c8f76c3a))
+* **readme:** make architecture-family bento clickable end-to-end ([22feb7f](https://github.com/apple-star18/all-agentic-architectures/commit/22feb7fdc4914553ab55f14a94b04c4937360690))
+* **readme:** use relative MD paths so links work on GitHub immediately ([b3dd660](https://github.com/apple-star18/all-agentic-architectures/commit/b3dd6600c97643555080ccd352a5edfd4fc1ff46))
+* **tests:** stub get_embeddings() so unit tests never call a real API ([3e3662f](https://github.com/apple-star18/all-agentic-architectures/commit/3e3662f9d28e42889a5a92d14004a22f8069e106))
+
+
+### Documentation
+
+* MkDocs Material site with bespoke dark-only aesthetic ([2b831be](https://github.com/apple-star18/all-agentic-architectures/commit/2b831be2867437ede953fb6b3687590e6f8806ea))
+* **readme:** modern emoji-free README rewrite ([c62f76f](https://github.com/apple-star18/all-agentic-architectures/commit/c62f76ff1aa0060e3d3a46f14dd42a117580db73))
+* **readme:** premium hero, badge row, stats block, star-history chart ([406d11b](https://github.com/apple-star18/all-agentic-architectures/commit/406d11bc278f0dd152869cdfcbedb64332ff9a2f))
+* **scripts:** orient visitors who click into scripts/ ([309e0ec](https://github.com/apple-star18/all-agentic-architectures/commit/309e0ec6fc3399f467907f03742af3de73f64482))
+* update repository ownership and links ([a927fc5](https://github.com/apple-star18/all-agentic-architectures/commit/a927fc502254d99754d76a8cbca48d6ecb5b464c))
+
+
+### Tests
+
+* 320 tests covering all 35 architectures + notebooks + helpers ([641841c](https://github.com/apple-star18/all-agentic-architectures/commit/641841c54fec7dfaacf92408c6675d205e88af69))
+
+
+### Chores
+
+* **main:** release 0.3.0 ([2ef8d94](https://github.com/apple-star18/all-agentic-architectures/commit/2ef8d9448c2a081a929ca551549f3e84f4545dd8))
+* **main:** release 0.3.0 ([664c3f4](https://github.com/apple-star18/all-agentic-architectures/commit/664c3f43c0a462bc41305c993edecdebe4ddf920))
+* pre-commit + community docs (CONTRIBUTING, COC, SECURITY, CHANGELOG) ([b1b410b](https://github.com/apple-star18/all-agentic-architectures/commit/b1b410bc19113cd5b9efed417cf9c37731a59ce4))
+* remove pre-rebuild notebooks and obsolete requirements.txt ([b813cef](https://github.com/apple-star18/all-agentic-architectures/commit/b813cef63c9ee21896f26435f8a23843522646f1))
+
 ## [0.3.0](https://github.com/FareedKhan-dev/all-agentic-architectures/compare/v0.2.0...v0.3.0) (2026-05-28)
 
 
