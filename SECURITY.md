@@ -13,7 +13,7 @@ Only the latest minor release of `agentic-architectures` receives security updat
 
 **Please do NOT open a public GitHub issue for security vulnerabilities.**
 
-Instead, email **fareedhassankhan12@gmail.com** with:
+Instead, use [GitHub private vulnerability reporting](https://github.com/apple-star18/all-agentic-architectures/security/advisories/new) and include:
 
 - A clear description of the vulnerability
 - Steps to reproduce (proof-of-concept code is ideal)

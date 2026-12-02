@@ -11,7 +11,7 @@ Thanks for your interest in `agentic-architectures`! There are three good ways t
 ## Development setup
 
 ```bash
-git clone https://github.com/FareedKhan-dev/all-agentic-architectures.git
+git clone https://github.com/apple-star18/all-agentic-architectures.git
 cd all-agentic-architectures
 
 python -m venv .venv

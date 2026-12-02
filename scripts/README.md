@@ -30,4 +30,4 @@ scripts/tailor_NN_<name>.py    →  notebooks/NN_<name>.ipynb         (§9 rewri
 | Found a prompt-tuning improvement | Edit the relevant `build_NN_<name>.py`, re-run the pipeline for that NN |
 | Tailor's regex broke after an output-format change | Edit `tailor_NN_commentary.py` |
 
-See [docs/tutorials/adding-your-own](https://fareedkhan-dev.github.io/all-agentic-architectures/tutorials/adding-your-own/) for the full 5-step add-an-architecture recipe.
+See [docs/tutorials/adding-your-own](../docs/tutorials/adding-your-own.md) for the full 5-step add-an-architecture recipe.

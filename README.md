@@ -12,8 +12,8 @@ leaderboard that ranks every architecture against every relevant task.
 
 <br>
 
-[![CI](https://img.shields.io/github/actions/workflow/status/FareedKhan-dev/all-agentic-architectures/ci.yml?branch=main&label=CI&logo=githubactions&logoColor=white&style=for-the-badge&color=0a0a0a)](https://github.com/FareedKhan-dev/all-agentic-architectures/actions/workflows/ci.yml)
-[![Docs](https://img.shields.io/github/actions/workflow/status/FareedKhan-dev/all-agentic-architectures/docs.yml?branch=main&label=DOCS&logo=materialformkdocs&logoColor=white&style=for-the-badge&color=6366f1)](https://fareedkhan-dev.github.io/all-agentic-architectures/)
+[![CI](https://img.shields.io/github/actions/workflow/status/apple-star18/all-agentic-architectures/ci.yml?branch=main&label=CI&logo=githubactions&logoColor=white&style=for-the-badge&color=0a0a0a)](https://github.com/apple-star18/all-agentic-architectures/actions/workflows/ci.yml)
+[![Docs](https://img.shields.io/badge/Docs-Available-6366f1?style=for-the-badge&logo=materialformkdocs&logoColor=white)](docs/index.md)
 [![PyPI](https://img.shields.io/pypi/v/agentic-architectures?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI&color=a855f7)](https://pypi.org/project/agentic-architectures/)
 [![License](https://img.shields.io/badge/license-MIT-ec4899?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
 
@@ -31,7 +31,7 @@ leaderboard that ranks every architecture against every relevant task.
 <a href="docs/benchmarks.md">
   <img alt="Benchmarks" src="https://img.shields.io/badge/Benchmarks-→-525252?style=for-the-badge&labelColor=525252" />
 </a>
-<a href="https://codespaces.new/FareedKhan-dev/all-agentic-architectures">
+<a href="https://codespaces.new/apple-star18/all-agentic-architectures">
   <img alt="Open in Codespaces" src="https://img.shields.io/badge/Open_in_Codespaces-→-737373?style=for-the-badge&labelColor=737373" />
 </a>
 
@@ -86,7 +86,7 @@ Same `.run(task)` interface across all 35 architectures. Same `ArchitectureResul
 <br>
 
 ```bash
-git clone https://github.com/FareedKhan-dev/all-agentic-architectures
+git clone https://github.com/apple-star18/all-agentic-architectures
 cd all-agentic-architectures
 
 python -m venv .venv
@@ -367,11 +367,11 @@ Four curated reading orders, depending on what you're trying to do.
 
 <div align="center">
 
-<a href="https://www.star-history.com/#FareedKhan-dev/all-agentic-architectures&Date">
+<a href="https://www.star-history.com/#apple-star18/all-agentic-architectures&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=FareedKhan-dev/all-agentic-architectures&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=FareedKhan-dev/all-agentic-architectures&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=FareedKhan-dev/all-agentic-architectures&type=Date" width="720" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=apple-star18/all-agentic-architectures&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=apple-star18/all-agentic-architectures&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=apple-star18/all-agentic-architectures&type=Date" width="720" />
   </picture>
 </a>
 
@@ -400,13 +400,12 @@ pytest -q
 
 | | |
 |---|---|
-| [**Full docs site**](https://fareedkhan-dev.github.io/all-agentic-architectures/) | Dark-mode site with embedded notebooks &nbsp;<sub><i>(live after first deploy)</i></sub> |
+| [**Documentation**](docs/index.md) | Guides to the architectures, tutorials, and benchmarks |
 | [Quickstart](docs/getting-started/quickstart.md) | One-command install, 8-line example |
 | [Switching providers](docs/getting-started/providers.md) | Capability matrix; one env var to swap |
 | [Add your own architecture](docs/tutorials/adding-your-own.md) | 5-step contributor recipe |
 | [Deterministic-picker pattern](docs/tutorials/deterministic-picker.md) | The central technical pattern, explained once |
 | [Memory variants](docs/tutorials/memory.md) | Comparison of all 7 memory shapes |
-| [API reference](https://fareedkhan-dev.github.io/all-agentic-architectures/reference/) | mkdocstrings auto-gen from docstrings &nbsp;<sub><i>(live after first deploy)</i></sub> |
 | [Benchmarks](docs/benchmarks.md) | Full per-task leaderboard with answer excerpts |
 
 ---
@@ -429,8 +428,8 @@ See [**CONTRIBUTING.md**](CONTRIBUTING.md) for the dev setup, code style, and co
   title         = {Agentic Architectures: A Library of 35 Production-Grade Agentic AI Patterns},
   author        = {Khan, Fareed},
   year          = {2026},
-  howpublished  = {\url{https://github.com/FareedKhan-dev/all-agentic-architectures}},
-  note          = {MIT licensed Python library and runnable textbook}
+  howpublished  = {\url{https://github.com/apple-star18/all-agentic-architectures}},
+  note          = {Maintained fork of work by Fareed Khan; MIT licensed Python library and runnable textbook}
 }
 ```
 
@@ -438,7 +437,7 @@ See [**CONTRIBUTING.md**](CONTRIBUTING.md) for the dev setup, code style, and co
 
 ## License
 
-[MIT](LICENSE) — © 2026 Fareed Khan.
+[MIT](LICENSE) — see the license for copyright notices. Maintained by [apple-star18](https://github.com/apple-star18).
 
 <br>
 

@@ -88,6 +88,6 @@ Pick an architecture, paste a snippet, ship.
 
 <div class="aa-cta">
   <a class="md-button md-button--primary" href="getting-started/quickstart/">Get started →</a>
-  <a class="md-button" href="https://github.com/FareedKhan-dev/all-agentic-architectures">View on GitHub</a>
+  <a class="md-button" href="https://github.com/apple-star18/all-agentic-architectures">View on GitHub</a>
 </div>
 </div>
